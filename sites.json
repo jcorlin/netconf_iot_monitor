@@ -1,0 +1,60 @@
+{
+    "schema_version": "1.0",
+    "credentials": {
+        "username_env": "WLC_NETCONF_USERNAME",
+        "password_env": "WLC_NETCONF_PASSWORD"
+    },
+    "defaults": {
+        "netconf_port": 830,
+        "netconf_timeout_seconds": 30,
+        "device_params": {
+            "name": "iosxe"
+        },
+        "hostkey_verify": false
+    },
+    "sites": [
+        {
+            "site_id": "sample-site-01",
+            "name": "Sample Campus 01",
+            "iot_mode": "dual",
+            "gateway_type": "advanced",
+            "beacon": {
+                "enabled": true,
+                "uuid": "11111111-2222-3333-4444-555555555555",
+                "allowed_tx_power": [
+                    3,
+                    7
+                ],
+                "allowed_interval_msec": [
+                    100,
+                    200
+                ]
+            },
+            "country": "US",
+            "city": "Sample City",
+            "timezone": "America/Denver",
+            "wlc": {
+                "hostname": "wlc-sample-01.example.com",
+                "ip": "10.0.255.4",
+                "port": 830
+            }
+        },
+        {
+            "site_id": "sample-site-02",
+            "name": "Sample Campus 02",
+            "iot_mode": "scan",
+            "gateway_type": "base",
+            "beacon": {
+                "enabled": false
+            },
+            "country": "US",
+            "city": "Example Town",
+            "timezone": "America/Chicago",
+            "wlc": {
+                "hostname": "wlc-sample-02.example.com",
+                "ip": "10.1.255.4",
+                "port": 830
+            }
+        }
+    ]
+}
