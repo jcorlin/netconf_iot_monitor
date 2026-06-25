@@ -68,6 +68,7 @@ python3 iot_infra_health.py \
 - `iot_infra_health.py`: main polling and aggregation script
 - `ncget.py`: reusable NETCONF helper
 - `sites.json`: site inventory and expected IoT policy
+- `groovy/`: Groovy 4 CLI port with direct NETCONF-over-SSH support
 - `raw_netconf/`: optional saved NETCONF responses
 
 ## Dependencies
