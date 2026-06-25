@@ -28,8 +28,9 @@ from ncget import NetconfClientError, build_subtree_filter, execute_netconf
 YANG_NAMESPACE = "http://cisco.com/ns/yang/Cisco-IOS-XE-wireless-access-point-oper"
 BLE_LTX_NAMESPACE = "http://cisco.com/ns/yang/Cisco-IOS-XE-wireless-ble-ltx-oper"
 SCRIPT_DIR = Path(__file__).resolve().parent
-DEFAULT_SITES_FILE = SCRIPT_DIR / "sites.json"
-DEFAULT_RAW_RESPONSE_DIR = SCRIPT_DIR / "raw_netconf"
+PROJECT_DIR = SCRIPT_DIR.parent
+DEFAULT_SITES_FILE = PROJECT_DIR / "sites.json"
+DEFAULT_RAW_RESPONSE_DIR = PROJECT_DIR / "raw_netconf"
 
 CAPWAP_FILTER = build_subtree_filter(
     f"""

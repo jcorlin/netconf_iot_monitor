@@ -1,6 +1,6 @@
 # Groovy CLI Version
 
-This directory contains a Groovy 4 CLI port of the Python collector in the project root.
+This directory contains a Groovy 4 CLI port of the Python collector in `python/`.
 
 The Groovy version is intended for local command-line execution, not embedded LogicMonitor execution. It uses SSHJ to open the NETCONF SSH subsystem directly.
 
